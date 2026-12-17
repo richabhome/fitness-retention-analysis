@@ -96,4 +96,3 @@ The Python analysis was executed in Google Colab and checked by running its cell
 
 Pinheiro, P., & Cavique, L. (2020). *Sport Services Dataset (Version 1).* Mendeley Data. [Dataset DOI](https://doi.org/10.17632/yprk4jdgnv.1) · [Research article](https://doi.org/10.1016/j.dib.2021.107054) · [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/).
 
-The same public dataset was used in a separate [AI transformation strategy case study](https://github.com/richabhome/lets-stay-growing). This project extends the exploratory analysis with statistical inference, cohort analysis and survival methods. The notebook was developed through an AI-assisted learning workflow.
